@@ -1,0 +1,22 @@
+Time resolution is 1 ps
+====================================================
+Starting Simulation of ewm_block
+====================================================
+[70000 ns] Reset Released.
+[70000 ns] Initializing SRAMs...
+[70000 ns] SRAMs Initialized.
+[90000 ns] Asserting start_ewm_process_tb.
+[95000 ns] De-asserted start_ewm_process_tb. Waiting for EWM completion...
+[195000 ns] Valid Output #1 (TB Kernel: 0, TB Element: 0): Real = 0 (00000000), Imag = 2 (00000002)
+[195000 ns] MATCH! TB Kernel 0, TB Element 0: Expected R=0, I=2
+[295000 ns] Valid Output #2 (TB Kernel: 0, TB Element: 1): Real = 0 (00000000), Imag = 4 (00000004)
+[295000 ns] MATCH! TB Kernel 0, TB Element 1: Expected R=0, I=4
+[395000 ns] Valid Output #3 (TB Kernel: 0, TB Element: 2): Real = 0 (00000000), Imag = 6 (00000006)
+[395000 ns] MATCH! TB Kernel 0, TB Element 2: Expected R=0, I=6
+[495000 ns] Valid Output #4 (TB Kernel: 0, TB Element: 3): Real = 0 (00000000), Imag = 8 (00000008)
+[495000 ns] MATCH! TB Kernel 0, TB Element 3: Expected R=0, I=8
+[595000 ns] Valid Output #5 (TB Kernel: 0, TB Element: 4): Real = 0 (00000000), Imag = 10 (0000000a)
+[695000 ns] Valid Output #6 (TB Kernel: 0, TB Element: 5): Real = 0 (00000000), Imag = 12 (0000000c)
+[795000 ns] Valid Output #7 (TB Kernel: 0, TB Element: 6): Real = 0 (00000000), Imag = 14 (0000000e)
+[895000 ns] Valid Output #8 (TB Kernel: 0, TB Element: 7): Real = 0 (00000000), Imag = 16 (00000010)
+[995000 ns] Valid Output #9 (TB Kernel: 0, TB Element: 8): Real = 0 (00000000), Imag = 18 (00000012)

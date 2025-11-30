@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_ewm_block_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_ewm_block" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="1,000.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,099.651 ns"></ZoomEndTime>
+      <Cursor1Time time="391.892 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="269"></NameColumnWidth>
+      <ValueColumnWidth column_width="136"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="16" />
+   <wvobject fp_name="/tb_ewm_block/clk_tb" type="logic">
+      <obj_property name="ElementShortName">clk_tb</obj_property>
+      <obj_property name="ObjectShortName">clk_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ewm_block/dut/current_ewm_state" type="array">
+      <obj_property name="ElementShortName">current_ewm_state[2:0]</obj_property>
+      <obj_property name="ObjectShortName">current_ewm_state[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ewm_block/reset_tb" type="logic">
+      <obj_property name="ElementShortName">reset_tb</obj_property>
+      <obj_property name="ObjectShortName">reset_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ewm_block/start_ewm_process_tb" type="logic">
+      <obj_property name="ElementShortName">start_ewm_process_tb</obj_property>
+      <obj_property name="ObjectShortName">start_ewm_process_tb</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ewm_block/fft_sram_read_en_dut" type="logic">
+      <obj_property name="ElementShortName">fft_sram_read_en_dut</obj_property>
+      <obj_property name="ObjectShortName">fft_sram_read_en_dut</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ewm_block/kernel_sram_read_en_dut" type="logic">
+      <obj_property name="ElementShortName">kernel_sram_read_en_dut</obj_property>
+      <obj_property name="ObjectShortName">kernel_sram_read_en_dut</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ewm_block/ewm_data_out_valid_dut" type="logic">
+      <obj_property name="ElementShortName">ewm_data_out_valid_dut</obj_property>
+      <obj_property name="ObjectShortName">ewm_data_out_valid_dut</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ewm_block/ewm_overall_done_dut" type="logic">
+      <obj_property name="ElementShortName">ewm_overall_done_dut</obj_property>
+      <obj_property name="ObjectShortName">ewm_overall_done_dut</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ewm_block/fft_sram_addr_dut" type="array">
+      <obj_property name="ElementShortName">fft_sram_addr_dut[3:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_sram_addr_dut[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ewm_block/kernel_sram_addr_dut" type="array">
+      <obj_property name="ElementShortName">kernel_sram_addr_dut[6:0]</obj_property>
+      <obj_property name="ObjectShortName">kernel_sram_addr_dut[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ewm_block/fft_sram_data_out_tb" type="array">
+      <obj_property name="ElementShortName">fft_sram_data_out_tb[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_sram_data_out_tb[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ewm_block/kernel_sram_data_out_tb" type="array">
+      <obj_property name="ElementShortName">kernel_sram_data_out_tb[31:0]</obj_property>
+      <obj_property name="ObjectShortName">kernel_sram_data_out_tb[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ewm_block/ewm_result_real_out_dut" type="array">
+      <obj_property name="ElementShortName">ewm_result_real_out_dut[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ewm_result_real_out_dut[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ewm_block/ewm_result_imag_out_dut" type="array">
+      <obj_property name="ElementShortName">ewm_result_imag_out_dut[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ewm_result_imag_out_dut[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ewm_block/fft_sram_mem" type="array">
+      <obj_property name="ElementShortName">fft_sram_mem[0:15][31:0]</obj_property>
+      <obj_property name="ObjectShortName">fft_sram_mem[0:15][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_ewm_block/kernel_sram_mem" type="array">
+      <obj_property name="ElementShortName">kernel_sram_mem[0:95][31:0]</obj_property>
+      <obj_property name="ObjectShortName">kernel_sram_mem[0:95][31:0]</obj_property>
+   </wvobject>
+</wave_config>
